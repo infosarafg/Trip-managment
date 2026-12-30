@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سفريات | Trip Planner - استكشف العالم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- شريط التنقل -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-plane-departure"></i>
+        <span>سفريات</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">الرئيسية</a></li>
+        <li><a href="#trips">الرحلات</a></li>
+        <li><a href="#destinations">الوجهات</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">تسجيل الدخول</a>
+        <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+      </div>
+      <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">✨ اكتشف العالم معنا</span>
+      <h1>رحلتك المثالية <span class="gradient-text">تبدأ من هنا</span></h1>
+      <p>استكشف أجمل الوجهات حول العالم واحجز رحلتك بكل سهولة وأمان</p>
+
+      <!-- مربع البحث -->
+      <div class="search-box">
+        <div class="search-field">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <label>الوجهة</label>
+            <input type="text" placeholder="إلى أين تريد السفر؟">
+          </div>
+        </div>
+        <div class="search-field">
+          <i class="fa-solid fa-calendar-days"></i>
+          <div>
+            <label>تاريخ المغادرة</label>
+            <input type="date">
+          </div>
+        </div>
+        <div class="search-field">
+          <i class="fa-solid fa-users"></i>
+          <div>
+            <label>عدد المسافرين</label>
+            <input type="number" min="1" value="1">
+          </div>
+        </div>
+        <button class="btn btn-search">
+          <i class="fa-solid fa-magnifying-glass"></i> ابحث
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><h3>+500</h3><p>رحلة متاحة</p></div>
+        <div class="stat"><h3>+50</h3><p>وجهة سياحية</p></div>
+        <div class="stat"><h3>+10K</h3><p>عميل سعيد</p></div>
+        <div class="stat"><h3>4.9★</h3><p>تقييم العملاء</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الرحلات المميزة -->
+  <section class="featured-trips" id="trips">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">الرحلات المميزة</span>
+        <h2>أفضل الرحلات <span class="gradient-text">المختارة لك</span></h2>
+        <p>اختر من بين مجموعة رائعة من الرحلات المصممة بعناية</p>
+      </div>
+
+      <div class="trips-grid">
+        <!-- بطاقة رحلة -->
+        <article class="trip-card">
+          <div class="trip-image">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="باريس">
+            <span class="trip-badge">الأكثر طلباً</span>
+            <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="trip-body">
+            <div class="trip-location">
+              <i class="fa-solid fa-location-dot"></i> باريس، فرنسا
+            </div>
+            <h3>رحلة باريس الساحرة</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-calendar"></i> 5 أيام</span>
+              <span><i class="fa-solid fa-users"></i> 12 مقعد</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24"></i> 4.9</span>
+            </div>
+            <div class="trip-footer">
+              <div class="price">
+                <span class="old-price">3,500</span>
+                <span class="new-price">2,800 <small>ر.س</small></span>
+              </div>
+              <a href="#" class="btn btn-book">احجز الآن</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip-card">
+          <div class="trip-image">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="دبي">
+            <span class="trip-badge">عرض خاص</span>
+            <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="trip-body">
+            <div class="trip-location"><i class="fa-solid fa-location-dot"></i> دبي، الإمارات</div>
+            <h3>مغامرة دبي الفاخرة</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-calendar"></i> 4 أيام</span>
+              <span><i class="fa-solid fa-users"></i> 8 مقاعد</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24"></i> 4.8</span>
+            </div>
+            <div class="trip-footer">
+              <div class="price">
+                <span class="new-price">2,400 <small>ر.س</small></span>
+              </div>
+              <a href="#" class="btn btn-book">احجز الآن</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="trip-card">
+          <div class="trip-image">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600" alt="إسطنبول">
+            <span class="trip-badge">جديد</span>
+            <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="trip-body">
+            <div class="trip-location"><i class="fa-solid fa-location-dot"></i> إسطنبول، تركيا</div>
+            <h3>جولة إسطنبول الثقافية</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-calendar"></i> 6 أيام</span>
+              <span><i class="fa-solid fa-users"></i> 15 مقعد</span>
+              <span><i class="fa-solid fa-star" style="color:#fbbf24"></i> 4.7</span>
+            </div>
+            <div class="trip-footer">
+              <div class="price">
+                <span class="new-price">1,950 <small>ر.س</small></span>
+              </div>
+              <a href="#" class="btn btn-book">احجز الآن</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center; margin-top:50px">
+        <a href="trips.html" class="btn btn-outline-large">عرض كل الرحلات <i class="fa-solid fa-arrow-left"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الوجهات -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">الوجهات</span>
+        <h2>اكتشف <span class="gradient-text">أجمل الوجهات</span></h2>
+      </div>
+      <div class="destinations-grid">
+        <div class="dest-card large" style="background-image:url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800')">
+          <div class="dest-info"><h3>باريس</h3><p>فرنسا</p></div>
+        </div>
+        <div class="dest-card" style="background-image:url('https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600')">
+          <div class="dest-info"><h3>دبي</h3><p>الإمارات</p></div>
+        </div>
+        <div class="dest-card" style="background-image:url('https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600')">
+          <div class="dest-info"><h3>إسطنبول</h3><p>تركيا</p></div>
+        </div>
+        <div class="dest-card" style="background-image:url('https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600')">
+          <div class="dest-info"><h3>روما</h3><p>إيطاليا</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo"><i class="fa-solid fa-plane-departure"></i><span>سفريات</span></a>
+          <p style="margin-top:15px;color:#94a3b8">رحلتك المثالية تبدأ من هنا. اكتشف العالم معنا بأفضل الأسعار وأرقى الخدمات.</p>
+          <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul><li><a href="#">الرئيسية</a></li><li><a href="#">الرحلات</a></li><li><a href="#">الوجهات</a></li><li><a href="#">من نحن</a></li></ul>
+        </div>
+        <div>
+          <h4>الخدمات</h4>
+          <ul><li><a href="#">حجز الرحلات</a></li><li><a href="#">تأشيرات السفر</a></li><li><a href="#">حجوزات الفنادق</a></li><li><a href="#">التأمين</a></li></ul>
+        </div>
+        <div>
+          <h4>اتصل بنا</h4>
+          <ul>
+            <li><i class="fa-solid fa-phone"></i> +966 500 000 000</li>
+            <li><i class="fa-solid fa-envelope"></i> info@safariyat.com</li>
+            <li><i class="fa-solid fa-location-dot"></i> الرياض، السعودية</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 سفريات. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
