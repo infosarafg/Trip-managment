@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إنشاء حساب | سفريات</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/auth.css">
+</head><body class="reg"><video id="bgv" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=70" aria-hidden="true"><source src="media/sea.webm" type="video/webm"><source src="media/sea.mp4" type="video/mp4"></video><div class="sea"></div>
+<section class="pane"><div class="top"><a href="index.html"><i class="fa-solid fa-arrow-right"></i> الرئيسية</a><button class="ib" id="th" type="button" aria-label="تبديل المظهر"></button></div><div class="wrap"><a class="clogo" href="index.html"><i class="fa-solid fa-plane-departure"></i>سفريات</a><h2>إنشاء حساب جديد</h2><p>املأ بياناتك، لن يستغرق الأمر أكثر من دقيقة.</p>
+<div class="msg e" id="erm" role="alert"></div>
+<form id="rf" novalidate>
+<div class="two"><div class="f"><label for="fn">الاسم</label><div class="in"><i class="fa-regular fa-user"></i><input id="fn" autocomplete="given-name"></div><div class="err">الاسم مطلوب</div></div><div class="f"><label for="ln">اللقب</label><div class="in"><i class="fa-regular fa-user"></i><input id="ln" autocomplete="family-name"></div><div class="err">اللقب مطلوب</div></div></div>
+<div class="f"><label for="em">البريد الإلكتروني</label><div class="in"><i class="fa-regular fa-envelope"></i><input id="em" type="email" autocomplete="email" placeholder="name@mail.com"></div><div class="err">أدخل بريداً إلكترونياً صحيحاً</div></div>
+<div class="two"><div class="f"><label for="ph">رقم الهاتف</label><div class="in"><i class="fa-solid fa-phone"></i><input id="ph" type="tel" autocomplete="tel" placeholder="0555 00 00 00"></div><div class="err">أدخل رقم هاتف صحيحاً</div></div><div class="f"><label for="db">تاريخ الميلاد (اختياري)</label><div class="in"><i class="fa-regular fa-calendar"></i><input id="db" type="date" autocomplete="bday"></div><div class="err"></div></div></div>
+<div class="f"><label for="ad">العنوان (اختياري)</label><div class="in"><i class="fa-solid fa-location-dot"></i><input id="ad" autocomplete="street-address"></div><div class="err"></div></div>
+<div class="f"><label for="pw">كلمة المرور</label><div class="in"><i class="fa-solid fa-lock"></i><input id="pw" type="password" autocomplete="new-password"><button type="button" class="eye" data-eye="pw" aria-label="إظهار كلمة المرور"><i class="fa-regular fa-eye"></i></button></div><div class="str" id="str"><i></i><i></i><i></i><i></i></div><div class="hint" id="sh">8 أحرف على الأقل مع حرف ورقم</div><div class="err">كلمة المرور يجب أن تضم 8 أحرف على الأقل مع حرف ورقم</div></div>
+<div class="f"><label for="pw2">تأكيد كلمة المرور</label><div class="in"><i class="fa-solid fa-lock"></i><input id="pw2" type="password" autocomplete="new-password"><button type="button" class="eye" data-eye="pw2" aria-label="إظهار كلمة المرور"><i class="fa-regular fa-eye"></i></button></div><div class="err">كلمتا المرور غير متطابقتين</div></div>
+<div class="f"><div class="row" style="margin:0"><label><input type="checkbox" id="tm"> أوافق على الشروط وسياسة الخصوصية</label></div><div class="err">يجب الموافقة على الشروط للمتابعة</div></div>
+<button class="btn" id="sb"><span>إنشاء الحساب</span></button></form>
+<p class="alt">لديك حساب؟ <a class="lnk" href="login.html">سجّل الدخول</a></p></div></section><div class="trust"><span><i class="fa-solid fa-shield-halved"></i> بياناتك مشفّرة وآمنة</span><span><i class="fa-solid fa-star"></i> تقييم 4.8 من مسافرينا</span><span><i class="fa-solid fa-headset"></i> دعم متواصل</span></div><script src="js/brand.js"></script><script src="js/reviews.js"></script><script src="js/store.js"></script><script src="js/auth.js"></script></body></html>

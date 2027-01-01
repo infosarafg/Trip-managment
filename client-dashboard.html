@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فضاء الزبون | سفريات</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/client.css">
+<script src="js/sidebar.js"></script>
+</head>
+<body>
+<aside id="sb"><a class="logo" href="index.html"><i class="fa-solid fa-plane-departure"></i>سفريات</a><nav></nav><a class="out" href="login.html"><i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج</a></aside>
+<main>
+<header><button class="burger" aria-label="القائمة" onclick="toggleSB()"><i class="fa-solid fa-bars"></i></button><h1 id="ttl"></h1><span class="sp"></span><button id="th" class="ib" aria-label="تبديل المظهر" onclick="setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark');go()"></button><a class="me" href="#profile"><div class="av"></div><div id="un"></div></a></header>
+<div id="view"></div>
+</main>
+<div id="modal"></div><div id="toast" role="status"></div>
+<script src="js/brand.js"></script><script src="js/reviews.js"></script>
+<script src="js/store.js"></script>
+<script src="js/invoice.js"></script>
+<script src="js/client.js"></script>
+</body>
+</html>

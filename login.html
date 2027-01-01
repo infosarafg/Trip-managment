@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تسجيل الدخول | سفريات</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/auth.css">
+</head><body><video id="bgv" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=70" aria-hidden="true"><source src="media/sea.webm" type="video/webm"><source src="media/sea.mp4" type="video/mp4"></video><div class="sea"></div>
+<section class="pane"><div class="top"><a href="index.html"><i class="fa-solid fa-arrow-right"></i> الرئيسية</a><button class="ib" id="th" type="button" aria-label="تبديل المظهر"></button></div><div class="wrap"><a class="clogo" href="index.html"><i class="fa-solid fa-plane-departure"></i>سفريات</a>
+<div class="view on" id="v-login"><h2>تسجيل الدخول</h2><p>أدخل بياناتك للوصول إلى حسابك.</p>
+<div class="msg ok" id="okm">تم إنشاء حسابك بنجاح. سجّل الدخول للمتابعة.</div><div class="msg e" id="erm" role="alert"></div>
+<form id="lf" novalidate>
+<div class="f"><label for="em">البريد الإلكتروني</label><div class="in"><i class="fa-regular fa-envelope"></i><input id="em" type="email" autocomplete="email" placeholder="name@mail.com"></div><div class="err">أدخل بريداً إلكترونياً صحيحاً</div></div>
+<div class="f"><label for="pw">كلمة المرور</label><div class="in"><i class="fa-solid fa-lock"></i><input id="pw" type="password" autocomplete="current-password" placeholder="••••••••"><button type="button" class="eye" data-eye="pw" aria-label="إظهار كلمة المرور"><i class="fa-regular fa-eye"></i></button></div><div class="err">أدخل كلمة المرور</div></div>
+<div class="row"><label><input type="checkbox" id="rm"> تذكرني</label><a href="#" class="lnk" id="fg">نسيت كلمة المرور؟</a></div>
+<button class="btn" id="sb"><span>تسجيل الدخول</span></button></form>
+<p class="alt">ليس لديك حساب؟ <a class="lnk" href="register.html">أنشئ حساباً جديداً</a></p></div>
+<div class="view" id="v-forgot"><h2>استعادة كلمة المرور</h2><p>أدخل بريدك وسنرسل لك رابطاً صالحاً لمدة ساعة لتعيين كلمة مرور جديدة.</p>
+<div class="msg ok" id="fok">تم الإرسال. تحقق من بريدك، وقد يكون في الرسائل غير المرغوبة.</div>
+<form id="ff" novalidate><div class="f"><label for="fe">البريد الإلكتروني</label><div class="in"><i class="fa-regular fa-envelope"></i><input id="fe" type="email" placeholder="name@mail.com"></div><div class="err">أدخل بريداً إلكترونياً صحيحاً</div></div><button class="btn"><span>إرسال رابط الاستعادة</span></button></form>
+<p class="alt"><a class="lnk" href="#" id="bk"><i class="fa-solid fa-arrow-right"></i> العودة لتسجيل الدخول</a></p></div>
+</div></section><div class="trust"><span><i class="fa-solid fa-shield-halved"></i> بياناتك مشفّرة وآمنة</span><span><i class="fa-solid fa-star"></i> تقييم 4.8 من مسافرينا</span><span><i class="fa-solid fa-headset"></i> دعم متواصل</span></div><script src="js/brand.js"></script><script src="js/reviews.js"></script><script src="js/store.js"></script><script src="js/auth.js"></script></body></html>

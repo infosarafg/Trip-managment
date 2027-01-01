@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كلمة مرور جديدة | سفريات</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/auth.css">
+</head><body><div class="sea"></div>
+<section class="pane"><div class="wrap"><h2>تعيين كلمة مرور جديدة</h2><p>8 أحرف على الأقل مع حرف ورقم.</p>
+<div class="msg ok" id="ok">تم تغيير كلمة المرور. <a class="lnk" href="login.html">سجّل الدخول</a></div><div class="msg e" id="er" role="alert"></div>
+<form id="f" novalidate>
+<div class="f"><label for="p1">كلمة المرور الجديدة</label><div class="in"><input id="p1" type="password" autocomplete="new-password"></div></div>
+<div class="f"><label for="p2">تأكيد كلمة المرور</label><div class="in"><input id="p2" type="password" autocomplete="new-password"></div></div>
+<button class="btn" id="sb"><span>حفظ</span></button></form></div></section>
+<script>
+const $=s=>document.querySelector(s),err=m=>{$('#er').textContent=m;$('#er').classList.add('on')};
+$('#f').onsubmit=async e=>{e.preventDefault();$('#er').classList.remove('on');const p=$('#p1').value;
+if(!(p.length>=8&&/[a-zA-Z\u0600-\u06FF]/.test(p)&&/\d/.test(p)))return err('كلمة المرور ضعيفة');
+if(p!=$('#p2').value)return err('كلمتا المرور غير متطابقتين');
+$('#sb').disabled=true;
+try{const r=await fetch('/api/password-reset/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:location.hash.slice(1),password:p})});
+if(!r.ok)throw 0;$('#f').hidden=true;$('#ok').classList.add('on')}
+catch(x){$('#sb').disabled=false;err('الرابط غير صالح أو منتهي. اطلب رابطاً جديداً.')}};
+</script></body></html>
