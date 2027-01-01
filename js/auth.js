@@ -15,7 +15,11 @@ $('#fg').onclick=e=>{e.preventDefault();show('forgot')};$('#bk').onclick=e=>{e.p
 L.onsubmit=e=>{e.preventDefault();err('');const ok=[bad('em',RE.em.test($('#em').value)),bad('pw',!!$('#pw').value)].every(Boolean);if(!ok)return;
 busy($('#sb'),1);/* TODO: fetch('/api/login',{method:'POST',body:JSON.stringify({email,password,remember})}) */
 setTimeout(()=>{const r=STORE.login($('#em').value,$('#pw').value);if(r.err){busy($('#sb'),0,'تسجيل الدخول');err(r.err);return}location.href=r.role=='admin'?'admin-dashboard.html':'client-dashboard.html'},700)};
+<<<<<<< HEAD
 $('#ff').onsubmit=e=>{e.preventDefault();if(!bad('fe',RE.em.test($('#fe').value)))return;const b=$('#ff .btn'),ok=$('#fok');busy(b,1);fetch('/api/password-reset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:$('#fe').value})}).then(r=>{if(!r.ok)throw 0;ok.textContent='إذا كان هذا البريد مسجّلاً فستصلك رسالة خلال دقائق. تحقق أيضاً من الرسائل غير المرغوبة.'}).catch(()=>{ok.textContent='تعذر الإرسال. تأكد من تشغيل server.py ثم حاول مجدداً.'}).finally(()=>{ok.classList.add('on');busy(b,0,'إرسال رابط الاستعادة')})}}
+=======
+$('#ff').onsubmit=e=>{e.preventDefault();if(!bad('fe',RE.em.test($('#fe').value)))return;/* TODO: POST /api/password-reset (جدول Password_Reset_Tokens) */$('#fok').classList.add('on')}}
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
 const R=$('#rf');
 if(R){const sc=p=>(p.length>=8)+(/[a-zA-Z\u0600-\u06FF]/.test(p)&&/\d/.test(p))+(/[^\w\s]/.test(p)||/[A-Z]/.test(p)&&/[a-z]/.test(p))+(p.length>=12);
 $('#pw').oninput=e=>{const s=sc(e.target.value);$('#str').className='str s'+s;$('#sh').textContent=e.target.value?['ضعيفة جداً','ضعيفة','مقبولة','جيدة','قوية'][s]:'8 أحرف على الأقل مع حرف ورقم'};

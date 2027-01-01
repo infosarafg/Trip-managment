@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 psycopg[binary]>=3.1,<4
+=======
+﻿psycopg[binary]>=3.2,<4
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24

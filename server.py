@@ -5,8 +5,11 @@
 
 للتجربة المحلية فقط: لا توجد مصادقة على /api/state.
 """
+<<<<<<< HEAD
 import base64
 import hmac
+=======
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
 import json
 import os
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -16,6 +19,7 @@ from urllib.parse import unquote, urlsplit
 import psycopg
 from psycopg.types.json import Jsonb
 
+<<<<<<< HEAD
 import mailer
 import reset
 
@@ -34,6 +38,9 @@ def load_env():
 load_env()
 if os.environ.get("RENDER_EXTERNAL_URL"):
     os.environ.setdefault("SITE_URL", os.environ["RENDER_EXTERNAL_URL"])
+=======
+ROOT = Path(__file__).resolve().parent
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
 DSN = os.environ.get("DATABASE_URL", "postgresql://postgres:postgres@localhost:5432/trip_planner_final")
 PORT = int(os.environ.get("PORT", 8000))
 PRIVATE = {".py", ".sql"}
@@ -44,6 +51,7 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
+<<<<<<< HEAD
     def parse_request(self):
         """كلمة مرور واحدة تحمي الموقع كله عند ضبط SITE_PASSWORD."""
         if not super().parse_request():
@@ -64,6 +72,8 @@ class Handler(SimpleHTTPRequestHandler):
         self.end_headers()
         return False
 
+=======
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
     def reply(self, code, body):
         raw = json.dumps(body, ensure_ascii=False).encode()
         self.send_response(code)
@@ -87,6 +97,7 @@ class Handler(SimpleHTTPRequestHandler):
             rev, data = db.execute("SELECT rev, data FROM App_State WHERE id = 1").fetchone()
         self.reply(200, {"rev": rev, "data": data})
 
+<<<<<<< HEAD
     def do_POST(self):
         origin = self.headers.get("Origin")
         if (self.headers.get("Content-Type") != "application/json"
@@ -116,6 +127,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.reply(200 if ok else 400, {"ok": ok})
         self.reply(404, {"error": "not found"})
 
+=======
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
     def do_PUT(self):
         # اشتراط JSON ونفس المصدر يمنع المواقع الأخرى من الكتابة
         origin = self.headers.get("Origin")
@@ -132,7 +145,10 @@ class Handler(SimpleHTTPRequestHandler):
         except (ValueError, KeyError, TypeError):
             return self.reply(400, {"error": "bad request"})
         with psycopg.connect(DSN) as db:
+<<<<<<< HEAD
             old = db.execute("SELECT data FROM App_State WHERE id = 1 FOR UPDATE").fetchone()[0]
+=======
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
             row = db.execute(
                 "UPDATE App_State SET data = %s, rev = rev + 1, updated_at = now() "
                 "WHERE id = 1 AND rev = %s RETURNING rev",
@@ -140,12 +156,19 @@ class Handler(SimpleHTTPRequestHandler):
             ).fetchone()
         if row is None:
             return self.reply(409, {"error": "conflict"})
+<<<<<<< HEAD
         mailer.from_changes(old, data)
+=======
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
         self.reply(200, {"rev": row[0]})
 
 
 if __name__ == "__main__":
     print(f"http://localhost:{PORT}/index.html")
+<<<<<<< HEAD
     # لا يُفتح الموقع للإنترنت إلا إذا كان محمياً بكلمة مرور
     host = "0.0.0.0" if os.environ.get("SITE_PASSWORD") else "127.0.0.1"
     ThreadingHTTPServer((host, PORT), Handler).serve_forever()
+=======
+    ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
+>>>>>>> 1ffc490cb162fd1d06152cfe49f0488473c76d24
